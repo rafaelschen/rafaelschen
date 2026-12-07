@@ -22,5 +22,5 @@ Atualmente fundei a Kova Stuidos, onde une design editorial, interfaces digitais
 ---
 
 ## 📬 Contato
-📧 **Email:** rmschen27@gmail.com  
+📧 **Email:** schen.oficial@gmail.com  
 🔗 **LinkedIn:** https://www.linkedin.com/in/rafael-schen-3a5a07213/
