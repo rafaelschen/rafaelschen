@@ -1,7 +1,7 @@
 ## 👋 Olá! Eu sou o Rafael Schen 🚀
 
-Analista/Desenvolvedor Júnior com foco em Dados, Automação e Back-end.  
-Atualmente trabalho na GM Financial, onde atuo com análise de dados, decisões de formalização e automações internas em Python.
+Desenvolvedor de Software & Automação e Back-end.  
+Atualmente fundei a Kova Stuidos, onde une design editorial, interfaces digitais e código para criar experiências web claras, rápidas e com identidade própria.
 
 ---
 
