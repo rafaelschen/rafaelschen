@@ -1,6 +1,7 @@
 ## 👋 Olá! Eu sou o Rafael Schen 🚀
 
 Desenvolvedor de Software & Automação, Full Stack & Dados.
+
 Atualmente fundei a Kova Stuidos, onde une design editorial, interfaces digitais e código para criar experiências web claras, rápidas e com identidade própria.
 
 ---
