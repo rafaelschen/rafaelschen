@@ -1,6 +1,7 @@
 # 👋 Olá! Eu sou o Rafael Schen 🚀
 
 Desenvolvedor de Software & Dados | ADS (UNIP)
+
 Sou fundador da **Kova Studios**, onde unimos design editorial, interfaces digitais e código para criar experiências web claras, rápidas e com identidade própria.
 
 ---
